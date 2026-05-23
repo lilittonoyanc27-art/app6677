@@ -1,0 +1,6 @@
+{
+  "name": "Spanish Reflexive Verbs and Mexican Games",
+  "description": "Interactive Spanish learning app with Armenian-Spanish translations of reflexive verbs, explanations, a quedar vs quedarse game, and Mexican mini-games hosted by Ernesto de Chevara de Ramirez.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
